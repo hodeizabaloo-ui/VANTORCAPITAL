@@ -323,6 +323,86 @@ textarea{width:100%;font:inherit;color:inherit;background:#0a0a08;border:1px sol
 .calc .row label{flex:1;min-width:150px}
 .eq{margin:8px 0 0;font-size:13px}
 input.need{border-color:var(--gold)!important;box-shadow:0 0 0 2px #d8b56a55}
+/* ---------- Online ---------- */
+#online [hidden]{display:none!important}
+.nbadge{display:inline-block;min-width:18px;padding:1px 6px;border-radius:99px;background:var(--dn);color:#14100a;font-size:11px;font-weight:700;line-height:16px;text-align:center;margin-left:4px;vertical-align:middle}
+nav button[aria-pressed=true] .nbadge,.mode button[aria-pressed=true] .nbadge{background:#14100a;color:var(--gold2)}
+.olTabs{margin:4px 0 14px}
+.olwrap{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:14px;align-items:start}
+.olside,.olmain{background:linear-gradient(170deg,#1b1a17,#0d0d0d);border:1px solid var(--bd);border-radius:10px;min-width:0}
+.olside{padding:12px;display:flex;flex-direction:column;gap:10px}
+.olsearch{display:flex;gap:8px}
+.olsearch input{flex:1;min-width:0}
+.olsearch button{white-space:nowrap}
+.olresults,.olgform{border:1px solid var(--gold);border-radius:8px;padding:10px;background:#d8b56a0d}
+.olresults h3,.olgform h3{margin:0 0 8px;font-size:14px;letter-spacing:.08em;color:var(--gold2);font-weight:500}
+.olres{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--bd);flex-wrap:wrap}
+.olres:last-child{border-bottom:0}
+.olres>div{flex:1;min-width:120px;display:flex;flex-direction:column}
+.olres b{overflow-wrap:anywhere}
+.olres .mu{font-size:13px}
+.olpicks{display:flex;flex-direction:column;gap:4px;max-height:200px;overflow:auto;margin:8px 0}
+.olpick{display:flex;gap:10px;align-items:center;padding:6px 8px;border:1px solid var(--bd);border-radius:6px;cursor:pointer}
+.olpick input{width:auto;flex:none}
+.olbtns{display:flex;gap:8px;flex-wrap:wrap}
+.ollist{display:flex;flex-direction:column;gap:6px;max-height:620px;overflow:auto}
+.olitem{display:flex;gap:10px;align-items:center;text-align:left;padding:10px;border-radius:8px;width:100%;background:none;position:relative}
+.olitem.sel{border-color:var(--gold);background:#d8b56a1f}
+.olitem.unread .olsub{color:var(--tx);font-weight:600}
+.olav{flex:none;width:38px;height:38px;display:flex;align-items:center;justify-content:center;font-size:24px;position:relative}
+.olav.on::after{content:"";position:absolute;right:-1px;bottom:0;width:11px;height:11px;border-radius:50%;background:var(--up);border:2px solid #111;box-shadow:0 0 8px var(--up)}
+.olmid{flex:1;min-width:0;display:flex;flex-direction:column}
+.oltop{display:flex;gap:8px;justify-content:space-between;align-items:baseline}
+.oltop b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.oltop .mu{font-size:12px;flex:none}
+.olsub{font-size:13px;color:var(--mu);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.olstar{font-size:18px;color:var(--mu);padding:2px 4px;cursor:pointer;flex:none}
+.olstar.on{color:var(--gold2)}
+.olhint{padding:8px}
+.olmain{min-height:560px;display:flex;flex-direction:column}
+.olempty{margin:auto;text-align:center;padding:30px;max-width:380px}
+#olChat{display:flex;flex-direction:column;height:clamp(380px,calc(100vh - 340px),640px);min-height:0}
+.olhead{display:flex;gap:10px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--bd);flex-wrap:wrap}
+.olhead button{padding:6px 12px;font-size:14px;border-radius:99px;background:none}
+.olhead button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#14100a}
+.olback{display:none}
+.oltitle{flex:1;min-width:120px;display:flex;flex-direction:column}
+.oltitle b{font-size:18px;overflow-wrap:anywhere}
+.oltitle .mu{font-size:13px}
+.oltitle .live{color:var(--up)}
+.olpanel{padding:12px;border-bottom:1px solid var(--bd);background:#d8b56a0d;max-height:300px;overflow:auto}
+.olpanel h3{margin:0 0 6px;font-size:15px;color:var(--gold2);font-weight:500}
+.olrank{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.olrank li{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:6px 10px;border:1px solid var(--bd);border-radius:8px}
+.olrank li.me{border-color:var(--gold);background:#d8b56a1a}
+.olrank .up{color:var(--up)}.olrank .dn{color:var(--dn)}
+.olmembers{list-style:none;margin:0 0 8px;padding:0}
+.olmembers li{padding:3px 0}
+.olrk{margin:0 0 4px;color:var(--gold2)}
+.olmsgs{flex:1;min-height:0;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:6px}
+.olday{align-self:center;font-size:12px;color:var(--mu);background:#ffffff0d;padding:2px 10px;border-radius:99px;margin:6px 0}
+.msg{max-width:78%;padding:7px 11px 4px;border-radius:12px 12px 12px 3px;background:#26231c;align-self:flex-start;display:flex;flex-direction:column;overflow-wrap:anywhere}
+.msg.me{align-self:flex-end;border-radius:12px 12px 3px 12px;background:#d8b56a33}
+.msgn{font-size:12px;color:var(--gold2);font-weight:600}
+.msgt{white-space:pre-wrap}
+.msgh{align-self:flex-end;font-size:11px;color:var(--mu);margin-top:2px}
+.olform{display:flex;gap:8px;padding:10px;border-top:1px solid var(--bd)}
+.olform input{flex:1;min-width:0;font-size:16px}
+.olavisos h2{margin:0 0 8px;font-size:22px}
+.olavisos h3{margin:14px 0 6px;font-size:15px;color:var(--gold2);font-weight:500}
+.olavisos h2:not(:first-child){margin-top:22px}
+.olnews{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:10px;border:1px solid var(--bd);border-radius:8px;margin-bottom:6px}
+.olnews.new{border-color:var(--gold);background:#d8b56a1a}
+@media(max-width:860px){
+  .olwrap{grid-template-columns:1fr}
+  #online:not(.inchat) .olmain{display:none}
+  #online.inchat .olside{display:none}
+  #olChat{height:calc(100vh - 180px);min-height:420px}
+  .olback{display:inline-block}
+  .ollist{max-height:none}
+  .msg{max-width:88%}
+}
+@media(max-width:600px){nav{flex-wrap:wrap}nav button{padding:8px 12px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -348,7 +428,7 @@ input.need{border-color:var(--gold)!important;box-shadow:0 0 0 2px #d8b56a55}
 <div id="app" hidden>
   <header>
     <span class="brand">VANTOR CAPITAL</span>
-    <nav aria-label="Secciones"><button type="button" id="navR">Mercado real</button><button type="button" id="navS">Simulación</button><button type="button" id="navP">Perfil</button></nav>
+    <nav aria-label="Secciones"><button type="button" id="navR">Mercado real</button><button type="button" id="navS">Simulación</button><button type="button" id="navO">Online <b class="nbadge" id="olBadge" hidden></b></button><button type="button" id="navP">Perfil</button></nav>
     <span class="right"><label class="mu" style="min-width:0">Moneda<select id="cur"></select></label><span class="who" id="who"></span><button type="button" class="link" id="out">Cerrar sesión</button></span>
   </header>
   <nav id="realSub" class="subnav" aria-label="Mercado real" hidden><button type="button" id="navM">Gráficos</button><button type="button" id="navC">Mi cartera</button></nav>
@@ -574,18 +654,10 @@ input.need{border-color:var(--gold)!important;box-shadow:0 0 0 2px #d8b56a55}
       <div class="pfprofit"><span class="mu">Beneficios totales</span><b id="pfProfit"></b></div>
     </section>
     <section class="card friends">
-      <div class="fhead"><h2>Amigos</h2><span class="badge" id="frCount"></span></div>
-      <p class="mu" id="frNote"></p>
-      <div class="addrow">
-        <input id="frName" maxlength="20" autocomplete="off" placeholder="Escribe el nombre de tu amigo" aria-label="Nombre de tu amigo">
-        <button type="button" class="p" id="frAdd">Añadir amigo</button>
-      </div>
-      <p class="mu" id="frMsg" role="status"></p>
-      <p class="mu" id="frEmpty">Todavía no tienes amigos añadidos.</p>
-      <h3 id="frFavH" hidden>★ Favoritos</h3>
-      <div class="fgrid2" id="frFav"></div>
-      <h3 id="frAllH" hidden>Todos tus amigos</h3>
-      <div class="fgrid2" id="frList"></div>
+      <div class="fhead"><h2>Amigos y chats</h2></div>
+      <p class="mu" id="pfOnNote"></p>
+      <p class="mu">Tus beneficios de esta semana: <b id="pfWeek"></b></p>
+      <p><button type="button" class="p" id="pfGoOnline">Abrir Online</button></p>
     </section>
     <section class="card">
       <h2>Editar mi perfil</h2>
@@ -621,6 +693,50 @@ input.need{border-color:var(--gold)!important;box-shadow:0 0 0 2px #d8b56a55}
       <div id="pDelete"></div>
     </details>
 
+  </div>
+  <div id="online" hidden>
+    <div class="hero"><h1>Online</h1><p class="mu">Chatea con tus amigos, crea grupos y compite cada semana.</p></div>
+    <div class="mode olTabs">
+      <button type="button" id="olTabC" aria-pressed="true">Chats <b class="nbadge" id="olTabBadgeC" hidden></b></button>
+      <button type="button" id="olTabA" aria-pressed="false">Avisos <b class="nbadge" id="olTabBadgeA" hidden></b></button>
+    </div>
+    <section class="card" id="olGate" hidden>
+      <h2>Elige tu nombre de jugador</h2>
+      <p class="mu">Para que tus amigos te encuentren y puedas chatear, primero pon tu nombre de jugador en tu perfil.</p>
+      <p><button type="button" class="p" id="olGoPerfil">Ir a mi perfil</button></p>
+    </section>
+    <div id="olBody">
+      <p class="mu" id="olNote" role="status"></p>
+      <section id="olChats" class="olwrap">
+        <aside class="olside">
+          <div class="olsearch"><input id="olSearch" maxlength="20" autocomplete="off" placeholder="Buscar jugador por nombre" aria-label="Buscar jugador por nombre"><button type="button" id="olNew">+ Grupo</button></div>
+          <div id="olResults" class="olresults" hidden></div>
+          <div id="olGroupForm" class="olgform" hidden>
+            <h3>Nuevo grupo</h3>
+            <input id="olGName" maxlength="30" autocomplete="off" placeholder="Nombre del grupo" aria-label="Nombre del grupo">
+            <div id="olGPick" class="olpicks"></div>
+            <div class="olbtns"><button type="button" class="p" id="olGCreate">Crear grupo</button><button type="button" id="olGCancel">Cancelar</button></div>
+            <p class="mu" id="olGMsg" role="status"></p>
+          </div>
+          <div id="olList" class="ollist"></div>
+        </aside>
+        <section class="olmain">
+          <div class="olempty" id="olEmpty"><p>Elige un chat o un grupo de la lista.</p><p class="mu">Busca a un jugador, envíale una solicitud de amistad y, cuando la acepte, podrás escribirle y ver si está en línea.</p></div>
+          <div id="olChat" hidden>
+            <header class="olhead">
+              <button type="button" id="olBack" class="olback" aria-label="Volver a la lista">←</button>
+              <div class="oltitle"><b id="olTitle"></b><span id="olSub" class="mu"></span></div>
+              <button type="button" id="olRankBtn" aria-pressed="false">🏆 Ranking</button>
+              <button type="button" id="olInfoBtn" aria-pressed="false"></button>
+            </header>
+            <div id="olPanel" class="olpanel" hidden></div>
+            <div id="olMsgs" class="olmsgs" role="log" aria-live="polite"></div>
+            <form id="olForm" class="olform"><input id="olText" maxlength="500" autocomplete="off" placeholder="Escribe un mensaje" aria-label="Mensaje"><button type="submit" class="p">Enviar</button></form>
+          </div>
+        </section>
+      </section>
+      <section id="olAvisos" class="card olavisos" hidden></section>
+    </div>
   </div>
 
 
@@ -1859,14 +1975,14 @@ function load() {
   try { raw = JSON.parse(store.get(skey())); } catch (e) {}
   if (!raw || typeof raw !== "object") raw = {};
   const sp = +raw.speed;
-  S = {user, mode: raw.mode === "live" ? "live" : "sim", speed: sp >= 0 && sp <= 1e6 ? sp : 60, sel: BY[raw.sel] ? raw.sel : "NASDAQ:AAPL", sim: clean(raw.sim, "sim"), live: clean(raw.live, "live"), bank: num(raw.bank), peak: Math.max(0, num(raw.peak)), rank: Math.max(0, Math.min(RANKS.length - 1, Math.floor(num(raw.rank))))};
+  S = {user, mode: raw.mode === "live" ? "live" : "sim", speed: sp >= 0 && sp <= 1e6 ? sp : 60, sel: BY[raw.sel] ? raw.sel : "NASDAQ:AAPL", sim: clean(raw.sim, "sim"), live: clean(raw.live, "live"), bank: num(raw.bank), peak: Math.max(0, num(raw.peak)), rank: Math.max(0, Math.min(RANKS.length - 1, Math.floor(num(raw.rank)))), wk: typeof raw.wk === "string" ? raw.wk : "", wb: num(raw.wb)};
   // cuentas anteriores con 100.000 $: se amplían a 1.000.000 $ sin tocar sus beneficios
   if (raw.v !== 2) for (const k of ["sim", "live"]) if (S[k].start === 100000) { S[k].cash += 900000; S[k].start = CASH0; }
   S.rank = Math.max(S.rank, rankOf(S.peak));
 }
 function save(cloud) {
   if (!S) return;
-  const v = JSON.stringify({v: 2, mode: S.mode, speed: S.speed, sel: S.sel, sim: S.sim, live: S.live, bank: S.bank, peak: S.peak, rank: S.rank});
+  const v = JSON.stringify({v: 2, mode: S.mode, speed: S.speed, sel: S.sel, sim: S.sim, live: S.live, bank: S.bank, peak: S.peak, rank: S.rank, wk: S.wk, wb: S.wb});
   if (cloud) persist("sim", v); else store.set(skey(), v);
 }
 function equity(kind) { const a = S[kind]; let v = a.cash; for (const [s, h] of Object.entries(a.pos)) v += h.q * ((kind === "sim" ? a.px[s] : livePx(s)) || h.avg); return v; }
@@ -1894,129 +2010,52 @@ function paintRank(p) {
   $(p + "RankBar").style.width = (top ? 100 : Math.max(0, Math.min(100, (S.peak - lo) / (hi - lo) * 100))) + "%";
   $(p + "RankSub").textContent = top ? "Has alcanzado el rango máximo." : "Te faltan " + usd(Math.max(0, hi - S.peak)) + " de beneficios para " + RANKS[rr + 1][0] + ".";
 }
-/* ---------- rangos, perfil y amigos ---------- */
-let perfilOn = false, beat = null, socialErr = "";
+/* ---------- rangos y perfil ---------- */
+let perfilOn = false, socialErr = "", beat = null;
 const ONLINE = 120000;
 const tidy = (v, max) => typeof v === "string" ? v.replace(/[\u0000-\u001f\u007f<>]/g, " ").replace(/\s+/g, " ").trim().slice(0, max) : "";
 const myProfile = () => { const p = json(FIELDS.player(), {}) || {}; return {name: tidy(p.name, 20), from: tidy(p.from, 40), bio: tidy(p.bio, 160)}; };
 const myName = () => myProfile().name;
-const pubMap = () => { const m = json("vsocial_pub", {}); return m && typeof m === "object" ? m : {}; };
-const flist = () => { const l = json(FIELDS.friends(), []); return Array.isArray(l) ? l.filter(x => x && typeof x.id === "string").slice(0, 100).map(x => ({id: x.id, name: tidy(x.name, 20), fav: x.fav === true})) : []; };
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+function ago(ms) {
+  const m = Math.floor(ms / 60000);
+  return m < 1 ? "hace un momento" : m < 60 ? "hace " + m + " min" : m < 1440 ? "hace " + Math.floor(m / 60) + " h" : "hace " + Math.floor(m / 1440) + " d";
+}
+const wkKey = (d = new Date()) => { const t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()); return new Date(t - ((new Date(t).getUTCDay() + 6) % 7) * 864e5).toISOString().slice(0, 10); };
+// beneficios de esta semana (el lunes se vuelve a empezar desde cero)
+function weekly() {
+  const k = wkKey();
+  if (S.wk !== k) { S.wk = k; S.wb = lifetime(); save(true); }
+  return lifetime() - S.wb;
+}
 
 function ensure() {
   if (S && S.user === user) return;
   load(); Object.keys(hists).forEach(k => delete hists[k]);
   startSocial();
 }
-function startSocial() { clearInterval(beat); publish(); beat = setInterval(() => { publish(); if (perfilOn) friends(); }, 30000); }
-function stopSocial() { clearInterval(beat); beat = null; publish(true); }
+function startSocial() { clearInterval(beat); publish(); beat = setInterval(publish, 45000); startOnline(); }
+function stopSocial() { clearInterval(beat); beat = null; publish(true); stopOnline(); }
 
 async function publish(off) {
   const mp = S && myProfile();
-  if (!mp || !mp.name) return;
-  const d = {name: mp.name, nl: mp.name.toLowerCase(), from: mp.from, bio: mp.bio, rank: S.rank, profit: Math.round(Math.max(0, S.peak)), seen: off ? 0 : Date.now()};
-  try {
-    if (FIREBASE_CONFIG) { if (cloudReady && fb) await fb.F.setDoc(fb.F.doc(fb.db, "perfiles", account.uid), d); }
-    else {
-      const m = pubMap();
-      if (m[d.nl] && m[d.nl].owner !== user) return;
-      m[d.nl] = {...d, owner: user}; store.set("vsocial_pub", JSON.stringify(m));
-    }
-    socialErr = "";
-  } catch (e) { socialErr = e.code || "error"; }
+  if (!mp || !mp.name || !DB.ready()) return;
+  const d = {name: mp.name, nl: mp.name.toLowerCase(), from: mp.from, bio: mp.bio, rank: S.rank, profit: Math.round(Math.max(0, S.peak)), wk: wkKey(), wp: Math.round(weekly()), seen: off ? 0 : Date.now()};
+  try { await DB.set("perfiles/" + myId(), d); socialErr = ""; } catch (e) { socialErr = e.code || "error"; }
 }
-window.vSocialForget = () => { const m = pubMap(); for (const k of Object.keys(m)) if (m[k].owner === user) delete m[k]; store.set("vsocial_pub", JSON.stringify(m)); };
 
 async function saveProfile() {
   const name = tidy($("pfName").value, 20), nl = name.toLowerCase(), msg = $("pfNameMsg");
   const from = tidy($("pfFrom").value, 40), bio = tidy($("pfBio").value, 160);
   if (!/^[\p{L}\p{N}_. -]{3,20}$/u.test(name)) { msg.textContent = "El nombre de jugador necesita de 3 a 20 letras, números, espacios, punto, guion o guion bajo."; return; }
   try {
-    if (FIREBASE_CONFIG) {
-      if (!cloudReady) throw {code: "offline"};
-      const q = await fb.F.getDocs(fb.F.query(fb.F.collection(fb.db, "perfiles"), fb.F.where("nl", "==", nl), fb.F.limit(1)));
-      if (!q.empty && q.docs[0].id !== account.uid) { msg.textContent = "Ese nombre ya está cogido."; return; }
-    } else {
-      const m = pubMap();
-      if (m[nl] && m[nl].owner !== user) { msg.textContent = "Ese nombre ya está cogido."; return; }
-      for (const k of Object.keys(m)) if (m[k].owner === user && k !== nl) delete m[k];
-      store.set("vsocial_pub", JSON.stringify(m));
-    }
+    if (!DB.ready()) throw {code: "offline"};
+    const q = await DB.list("perfiles", [["nl", "==", nl]], {limit: 1});
+    if (q.length && q[0].id !== myId()) { msg.textContent = "Ese nombre ya está cogido."; return; }
   } catch (e) { msg.textContent = "No se pudo comprobar el nombre ahora mismo."; return; }
   persist("player", JSON.stringify({name, from, bio}));
   msg.textContent = "Perfil guardado.";
-  await publish(); paintPerfil();
-}
-async function lookup(nl) {
-  if (FIREBASE_CONFIG) {
-    const q = await fb.F.getDocs(fb.F.query(fb.F.collection(fb.db, "perfiles"), fb.F.where("nl", "==", nl), fb.F.limit(1)));
-    return q.empty ? null : {id: q.docs[0].id, ...q.docs[0].data()};
-  }
-  const e = pubMap()[nl];
-  return e ? {id: nl, ...e} : null;
-}
-async function fetchFriend(f) {
-  if (FIREBASE_CONFIG) { const d = await fb.F.getDoc(fb.F.doc(fb.db, "perfiles", f.id)); return d.exists() ? {id: f.id, ...d.data()} : null; }
-  const e = pubMap()[f.id];
-  return e ? {id: f.id, ...e} : null;
-}
-async function addFriend() {
-  const raw = tidy($("frName").value, 20), nl = raw.toLowerCase(), msg = $("frMsg");
-  if (!raw) return;
-  if (nl === myName().toLowerCase()) { msg.textContent = "Ese eres tú."; return; }
-  let f;
-  try { f = await lookup(nl); } catch (e) { msg.textContent = "No se pudo buscar ahora mismo" + (e.code ? " (" + e.code + ")" : "") + "."; return; }
-  if (!f) { msg.textContent = "No existe ningún jugador con ese nombre."; return; }
-  const l = flist();
-  if (l.some(x => x.id === f.id)) { msg.textContent = "Ya es tu amigo."; return; }
-  l.push({id: f.id, name: tidy(String(f.name), 20), fav: false});
-  persist("friends", JSON.stringify(l));
-  $("frName").value = ""; msg.textContent = tidy(String(f.name), 20) + " añadido. Pulsa la estrella para ponerlo en favoritos.";
-  friends();
-}
-function ago(ms) {
-  const m = Math.floor(ms / 60000);
-  return m < 1 ? "hace un momento" : m < 60 ? "hace " + m + " min" : m < 1440 ? "hace " + Math.floor(m / 60) + " h" : "hace " + Math.floor(m / 1440) + " d";
-}
-const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-function friendCard(f, d) {
-  const card = el("div", "fcard" + (f.fav ? " fav" : "")), mid = el("div"), act = el("div", "facts");
-  const g = el("div"), r = d ? Math.min(RANKS.length - 1, Math.max(0, Math.floor(+d.rank) || 0)) : 0;
-  g.innerHTML = gemSVG(r, 46);
-  mid.append(el("div", "nm", d ? tidy(String(d.name), 20) : f.name));
-  if (d) {
-    const rk = el("div", "rk", RANKS[r][0] + " · " + usd(+d.profit || 0));
-    if (RANKS[r][1] !== "god") rk.style.color = RANKS[r][1]; else rk.classList.add("god");
-    mid.append(rk);
-    const from = tidy(String(d.from || ""), 40), bio = tidy(String(d.bio || ""), 160);
-    if (from) mid.append(el("div", "fr", "📍 " + from));
-    mid.append(el("div", "bio", bio || "Sin descripción."));
-    const on = Date.now() - (+d.seen || 0) < ONLINE, st = el("div", "st"), dot = el("span", "dot" + (on ? " on" : ""));
-    st.append(dot, on ? "En línea" : "Desconectado" + (d.seen > 0 ? " · " + ago(Date.now() - d.seen) : ""));
-    mid.append(st);
-  } else mid.append(el("div", "st", d === null ? "Cuenta eliminada" : "Sin conexión con la base de datos"));
-  const star = el("button", "star" + (f.fav ? " on" : ""), f.fav ? "★" : "☆");
-  star.type = "button"; star.title = f.fav ? "Quitar de favoritos" : "Añadir a favoritos"; star.setAttribute("aria-label", star.title); star.setAttribute("aria-pressed", f.fav);
-  star.addEventListener("click", () => { persist("friends", JSON.stringify(flist().map(x => x.id === f.id ? {...x, fav: !x.fav} : x))); friends(); });
-  const rm = el("button", "", "Quitar"); rm.type = "button";
-  rm.addEventListener("click", () => { persist("friends", JSON.stringify(flist().filter(x => x.id !== f.id))); friends(); });
-  act.append(star, rm); card.append(g, mid, act);
-  return card;
-}
-async function friends() {
-  const l = flist();
-  $("frEmpty").hidden = l.length > 0;
-  const rows = await Promise.all(l.map(f => fetchFriend(f).catch(() => undefined)));
-  const items = l.map((f, i) => ({f, d: rows[i]})).sort((a, b) => (b.f.fav - a.f.fav) || ((Date.now() - (+(b.d && b.d.seen) || 0) < ONLINE) - (Date.now() - (+(a.d && a.d.seen) || 0) < ONLINE)) || a.f.name.localeCompare(b.f.name, "es"));
-  const fav = $("frFav"), all = $("frList");
-  fav.textContent = ""; all.textContent = "";
-  let online = 0;
-  for (const {f, d} of items) {
-    if (d && Date.now() - (+d.seen || 0) < ONLINE) online++;
-    (f.fav ? fav : all).append(friendCard(f, d));
-  }
-  $("frFavH").hidden = !fav.children.length; $("frAllH").hidden = !all.children.length || !fav.children.length;
-  $("frCount").textContent = l.length ? online + " en línea de " + l.length : "";
+  await publish(); paintPerfil(); if (typeof paintOnline === "function") paintOnline();
 }
 function buildLadder() {
   const ol = $("pfLadder");
@@ -2039,19 +2078,433 @@ function paintPerfil() {
   for (const [id, v] of [["pfName", mp.name], ["pfFrom", mp.from], ["pfBio", mp.bio]]) if (document.activeElement !== $(id)) $(id).value = v;
   $("pfCount").textContent = $("pfBio").value.length + " / 160";
   [...$("pfLadder").children].forEach((li, i) => li.classList.toggle("me", i === S.rank));
-  $("frNote").textContent = (FIREBASE_CONFIG
-    ? "Escribe el nombre de jugador de tu amigo para añadirlo. Verás su rango, su descripción, de dónde es y si está en línea."
-    : "Modo local: solo puedes añadir a jugadores con cuenta en este mismo navegador. Para añadir amigos desde otros dispositivos hay que conectar la base de datos (Firebase).")
-    + (socialErr === "permission-denied" ? " Firebase rechaza el acceso a la colección «perfiles»: añade las reglas de la guía." : "");
+  $("pfWeek").textContent = (weekly() >= 0 ? "+" : "") + usd(weekly());
+  $("pfOnNote").textContent = FIREBASE_CONFIG ? "Busca a tus amigos por su nombre, chatea, crea grupos y compite en el ranking semanal." : "Modo local: solo puedes añadir a jugadores con cuenta en este mismo navegador. Para jugar con amigos desde otros dispositivos hay que conectar la base de datos (Firebase).";
   if (!mp.name) $("pfNameMsg").textContent = "Elige un nombre de jugador para que tus amigos puedan encontrarte.";
 }
-function openPerfil() { perfilOn = true; ensure(); buildLadder(); paintPerfil(); friends(); }
+function openPerfil() { perfilOn = true; ensure(); buildLadder(); paintPerfil(); }
 $("pfSave").addEventListener("click", saveProfile);
 $("pfName").addEventListener("keydown", e => { if (e.key === "Enter") saveProfile(); });
 $("pfBio").addEventListener("input", () => { $("pfCount").textContent = $("pfBio").value.length + " / 160"; });
-$("frAdd").addEventListener("click", addFriend);
-$("frName").addEventListener("keydown", e => { if (e.key === "Enter") addFriend(); });
+$("pfGoOnline").addEventListener("click", () => go("online"));
 $("ruOk").addEventListener("click", () => { $("rankUp").hidden = true; });
+
+/* ---------- Online: amigos, chats, grupos, ranking semanal y avisos ---------- */
+const myId = () => FIREBASE_CONFIG ? (account ? account.uid : "") : (user || "").toLowerCase();
+const LDB = "vol_db_v1";
+const lmatch = (a, op, b) => op === "==" ? a === b : op === "array-contains" ? Array.isArray(a) && a.includes(b) : op === ">=" ? a >= b : op === "<" ? a < b : op === ">" ? a > b : false;
+// una sola interfaz de datos: en modo local guarda en el navegador y con Firebase usa Firestore
+const DB = {
+  ready: () => FIREBASE_CONFIG ? !!(cloudReady && fb) : true,
+  local() { const d = json(LDB, {}); return d && typeof d === "object" && !Array.isArray(d) ? d : {}; },
+  ref(p) { return fb.F.doc(fb.db, ...p.split("/")); },
+  async get(p) {
+    if (FIREBASE_CONFIG) { const s = await fb.F.getDoc(this.ref(p)); return s.exists() ? {id: s.id, ...s.data()} : null; }
+    const v = this.local()[p]; return v ? {id: p.split("/").pop(), ...v} : null;
+  },
+  async set(p, data, merge) {
+    if (FIREBASE_CONFIG) return fb.F.setDoc(this.ref(p), data, merge ? {merge: true} : {});
+    const d = this.local(); d[p] = merge && d[p] ? {...d[p], ...data} : data; store.set(LDB, JSON.stringify(d));
+  },
+  async del(p) {
+    if (FIREBASE_CONFIG) return fb.F.deleteDoc(this.ref(p));
+    const d = this.local(); delete d[p]; store.set(LDB, JSON.stringify(d));
+  },
+  async list(c, filters = [], o = {}) {
+    if (FIREBASE_CONFIG) {
+      const F = fb.F, q = [...filters.map(f => F.where(...f))];
+      if (o.order) q.push(o.order[0] === "-" ? F.orderBy(o.order.slice(1), "desc") : F.orderBy(o.order));
+      if (o.limit) q.push(F.limit(o.limit));
+      return (await F.getDocs(F.query(F.collection(fb.db, ...c.split("/")), ...q))).docs.map(s => ({id: s.id, ...s.data()}));
+    }
+    const d = this.local(), pre = c + "/";
+    let r = Object.keys(d).filter(k => k.startsWith(pre) && !k.slice(pre.length).includes("/")).map(k => ({id: k.slice(pre.length), ...d[k]}));
+    for (const [f, op, v] of filters) r = r.filter(x => lmatch(x[f], op, v));
+    if (o.order) { const desc = o.order[0] === "-", f = desc ? o.order.slice(1) : o.order; r.sort((a, b) => (a[f] > b[f] ? 1 : a[f] < b[f] ? -1 : 0) * (desc ? -1 : 1)); }
+    return o.limit ? r.slice(0, o.limit) : r;
+  }
+};
+window.vSocialForget = () => {
+  if (FIREBASE_CONFIG) return;
+  const d = DB.local(), me = myId();
+  for (const k of Object.keys(d)) {
+    const v = d[k], top = k.split("/").length === 2;
+    if (k === "perfiles/" + me) delete d[k];
+    else if (k.startsWith("amistades/") && v.users && v.users.includes(me)) delete d[k];
+    else if (k.startsWith("chats/") && top && v.members && v.members.includes(me)) { if (v.type === "dm") delete d[k]; else v.members = v.members.filter(x => x !== me); }
+  }
+  store.set(LDB, JSON.stringify(d)); store.remove(nkey());
+};
+
+const pid = (a, b) => [a, b].sort().join("|");
+const OL = {tab: "chats", cid: null, panel: "", fr: [], chats: [], msgs: {}, at: {base: 0, rank: 0}, sig: {}, busy: false, t: null, q: 0};
+let N = null; // avisos y marcas de lectura (solo en este dispositivo)
+const nkey = () => "vol_n_" + myId();
+function loadN() {
+  const r = json(nkey(), {});
+  N = {id: myId(), seen: r.seen || {}, items: Array.isArray(r.items) ? r.items.slice(0, 50) : [], snap: r.snap || {}, out: Array.isArray(r.out) ? r.out : [], fav: r.fav || {}, inited: !!r.inited};
+}
+const saveN = () => { if (N) store.set(nkey(), JSON.stringify(N)); };
+function note(k, txt) { N.items.unshift({id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), k, txt, ts: Date.now(), read: false}); N.items = N.items.slice(0, 50); saveN(); }
+
+const pcache = {};
+async function prof(id, force) {
+  const c = pcache[id], ttl = $("online").hidden ? 60000 : 15000;
+  if (!force && c && Date.now() - c.at < ttl) return c.d;
+  try { const d = await DB.get("perfiles/" + id); pcache[id] = {d, at: Date.now()}; return d; } catch (e) { return c ? c.d : undefined; }
+}
+const wkOf = p => p && p.wk === wkKey() ? +p.wp || 0 : 0;
+const isOn = p => !!p && Date.now() - (+p.seen || 0) < ONLINE;
+const other = x => x.users.find(u => u !== myId());
+const nameIn = (x, id) => tidy(String((x.names && x.names[id]) || "?"), 20);
+const friendsList = () => OL.fr.filter(x => x.status === "accepted" && Array.isArray(x.users)).map(x => ({id: other(x), name: nameIn(x, other(x)), pid: x.id}));
+const reqIn = () => OL.fr.filter(x => x.status === "pending" && x.from !== myId() && Array.isArray(x.users));
+const reqOut = () => OL.fr.filter(x => x.status === "pending" && x.from === myId() && Array.isArray(x.users));
+function convs() {
+  const byId = Object.fromEntries(OL.chats.map(c => [c.id, c])), out = [];
+  for (const f of friendsList()) { const c = byId[f.pid] || {}; out.push({id: f.pid, type: "dm", name: f.name, peer: f.id, lastTs: +c.lastTs || 0, last: tidy(String(c.last || ""), 80), lastBy: c.lastBy || "", fav: !!N.fav[f.id]}); }
+  for (const c of OL.chats) if (c.type === "group" && Array.isArray(c.members)) out.push({id: c.id, type: "group", name: tidy(String(c.name || "Grupo"), 30), members: c.members, names: c.names || {}, owner: c.owner, lastTs: +c.lastTs || 0, last: tidy(String(c.last || ""), 80), lastBy: c.lastBy || "", fav: false});
+  return out.sort((a, b) => (b.fav - a.fav) || (b.lastTs - a.lastTs) || a.name.localeCompare(b.name, "es"));
+}
+const RANKCONV = {id: "__amigos", type: "rank", name: "Ranking semanal con amigos", lastTs: 0};
+const conv = id => id === RANKCONV.id ? RANKCONV : convs().find(c => c.id === id);
+const unread = c => c.lastTs > (N.seen[c.id] || 0) && c.lastBy && c.lastBy !== myId();
+
+/* ---------- datos ---------- */
+async function refreshBase() {
+  const me = myId();
+  const [fr, ch] = await Promise.all([DB.list("amistades", [["users", "array-contains", me]]), DB.list("chats", [["members", "array-contains", me]])]);
+  OL.fr = fr; OL.chats = ch;
+  const out = reqOut().map(other);
+  for (const id of N.out) if (!out.includes(id)) { const f = friendsList().find(x => x.id === id); if (f) note("acc", f.name + " ha aceptado tu solicitud de amistad."); }
+  N.out = out; saveN();
+  await Promise.all(friendsList().map(f => prof(f.id)));
+}
+async function refreshMsgs(cid) {
+  if (!cid || cid === RANKCONV.id) return;
+  const have = OL.msgs[cid] || (OL.msgs[cid] = []), lastTs = have.length ? have[have.length - 1].ts : 0;
+  let rows = [];
+  try {
+    rows = lastTs ? await DB.list("chats/" + cid + "/msgs", [["ts", ">=", lastTs]], {order: "ts"}) : (await DB.list("chats/" + cid + "/msgs", [], {order: "-ts", limit: 100})).reverse();
+  } catch (e) { return; }
+  let added = false;
+  for (const r of rows) if (!have.some(m => m.id === r.id)) { have.push({id: r.id, from: r.from, n: tidy(String(r.n || ""), 20), text: tidy(String(r.text || ""), 500), ts: +r.ts || 0}); added = true; }
+  if (added) { have.sort((a, b) => a.ts - b.ts || (a.id < b.id ? -1 : 1)); if (OL.cid === cid) { N.seen[cid] = Date.now(); saveN(); } }
+}
+async function checkRanks() {
+  const me = myId(), mine = Math.round(weekly());
+  for (const c of [RANKCONV, ...convs().filter(c => c.type === "group")]) {
+    const ids = c.type === "rank" ? friendsList().map(f => f.id) : c.members.filter(x => x !== me);
+    const ps = await Promise.all(ids.map(id => prof(id)));
+    const ahead = ids.filter((id, i) => ps[i] && wkOf(ps[i]) > mine), prev = N.snap[c.id];
+    if (prev && N.inited) for (const id of ahead) if (!prev.includes(id)) {
+      note("rank", tidy(String(ps[ids.indexOf(id)].name), 20) + " te ha adelantado en " + (c.type === "rank" ? "el ranking de amigos" : "el grupo «" + c.name + "»") + ". Ahora vas en el puesto " + (ahead.length + 1) + ".");
+    }
+    N.snap[c.id] = ahead;
+  }
+  N.inited = true; saveN();
+}
+async function olTick(force) {
+  const me = myId();
+  if (OL.busy) { if (force) OL.again = true; return; }
+  if (!me || !DB.ready() || !myName()) { if (me && DB.ready() && N && N.id === me) paintBadges(); return; }
+  OL.busy = true;
+  try {
+    if (!N || N.id !== me) loadN();
+    const vis = !$("online").hidden, now = Date.now();
+    if (force || now - OL.at.base > (vis ? 8000 : 45000)) { OL.at.base = now; await refreshBase(); }
+    if (vis && OL.cid) await refreshMsgs(OL.cid);
+    if (force || now - OL.at.rank > (vis ? 20000 : 60000)) { OL.at.rank = now; await checkRanks(); }
+  } catch (e) { OL.err = e && e.code || "error"; }
+  OL.busy = false;
+  if (N) { paintBadges(); if (!$("online").hidden) paintOnline(); }
+  if (OL.again) { OL.again = false; olTick(true); }
+}
+function startOnline() { stopOnline(); OL.t = setInterval(() => { if (!document.hidden) olTick(); }, 4000); olTick(true); }
+function stopOnline() { clearInterval(OL.t); OL.t = null; N = null; OL.cid = null; OL.fr = []; OL.chats = []; OL.msgs = {}; OL.at = {base: 0, rank: 0}; OL.sig = {}; OL.panel = ""; for (const k of Object.keys(pcache)) delete pcache[k]; $("online").classList.remove("inchat"); }
+window.addEventListener("storage", e => { if (e.key === LDB && !FIREBASE_CONFIG) { for (const k of Object.keys(pcache)) delete pcache[k]; olTick(true); } });
+
+/* ---------- acciones ---------- */
+const say2 = t => { $("olNote").textContent = t || ""; };
+const errTxt = e => e && e.code === "permission-denied" ? " Firebase ha rechazado la operación: revisa que has publicado las reglas nuevas." : "";
+async function sendRequest(p) {
+  const me = myId();
+  try {
+    await refreshBase();
+    const ex = OL.fr.find(x => x.users.includes(p.id));
+    if (ex) {
+      if (ex.status === "pending" && ex.from !== me) return respond(ex, true);
+      return say2(ex.status === "accepted" ? "Ya sois amigos." : "Ya le enviaste una solicitud.");
+    }
+    await DB.set("amistades/" + pid(me, p.id), {users: [me, p.id], names: {[me]: myName(), [p.id]: tidy(String(p.name), 20)}, from: me, status: "pending", ts: Date.now()});
+    say2("Solicitud enviada a " + tidy(String(p.name), 20) + ". Cuando la acepte podrás chatear y ver si está en línea.");
+  } catch (e) { say2("No se pudo enviar la solicitud." + errTxt(e)); }
+  await olTick(true); doSearch();
+}
+async function respond(x, ok) {
+  try {
+    if (ok) await DB.set("amistades/" + x.id, {status: "accepted", since: Date.now()}, true); else await DB.del("amistades/" + x.id);
+  } catch (e) { say2("No se pudo completar." + errTxt(e)); }
+  await olTick(true); doSearch();
+}
+async function removeFriend(f) {
+  if (!confirm("¿Quitar a " + f.name + " de tus amigos?")) return;
+  try { await DB.del("amistades/" + f.pid); } catch (e) { say2("No se pudo quitar." + errTxt(e)); }
+  if (OL.cid === f.pid) closeChat();
+  await olTick(true);
+}
+async function doSearch() {
+  const q = tidy($("olSearch").value, 20).toLowerCase(), box = $("olResults"), tok = ++OL.q;
+  if (q.length < 2) { box.hidden = true; box.textContent = ""; return; }
+  let rows = [];
+  try { rows = await DB.list("perfiles", [["nl", ">=", q], ["nl", "<", q + "\uf8ff"]], {limit: 8}); } catch (e) { box.hidden = false; box.textContent = ""; box.append(el("p", "mu", "No se pudo buscar ahora mismo." + errTxt(e))); return; }
+  if (tok !== OL.q) return;
+  const me = myId(); box.hidden = false; box.textContent = "";
+  box.append(el("h3", "", "Jugadores"));
+  rows = rows.filter(r => r.id !== me && typeof r.name === "string");
+  if (!rows.length) box.append(el("p", "mu", "No hay ningún jugador con ese nombre. Tiene que haber entrado y puesto su nombre en Perfil."));
+  for (const r of rows) {
+    const ex = OL.fr.find(x => Array.isArray(x.users) && x.users.includes(r.id)), row = el("div", "olres"), g = el("span");
+    const rk = Math.min(RANKS.length - 1, Math.max(0, Math.floor(+r.rank) || 0));
+    g.innerHTML = gemSVG(rk, 30);
+    const mid = el("div"); mid.append(el("b", "", tidy(String(r.name), 20)), el("span", "mu", RANKS[rk][0] + (r.from ? " · 📍 " + tidy(String(r.from), 40) : "")));
+    const b = el("button", ex && ex.status === "pending" && ex.from !== me ? "p" : "", ""); b.type = "button";
+    if (!ex) { b.textContent = "Enviar solicitud"; b.addEventListener("click", () => sendRequest(r)); }
+    else if (ex.status === "accepted") { b.textContent = "Amigos ✓"; b.disabled = true; }
+    else if (ex.from === me) { b.textContent = "Solicitud enviada"; b.disabled = true; }
+    else { b.textContent = "Aceptar solicitud"; b.addEventListener("click", () => respond(ex, true)); }
+    row.append(g, mid, b); box.append(row);
+  }
+}
+function openChat(id) {
+  OL.cid = id; OL.panel = id === RANKCONV.id ? "rank" : ""; N.seen[id] = Date.now(); saveN();
+  $("online").classList.add("inchat"); OL.sig = {}; paintOnline();
+  refreshMsgs(id).then(() => { paintOnline(); scrollEnd(true); });
+}
+function closeChat() { OL.cid = null; OL.panel = ""; $("online").classList.remove("inchat"); OL.sig = {}; paintOnline(); }
+async function sendMsg(e) {
+  e.preventDefault();
+  const t = tidy($("olText").value, 500), c = OL.cid && conv(OL.cid);
+  if (!t || !c || c.type === "rank") return;
+  const me = myId(), ts = Date.now(), id = ts.toString(36) + Math.random().toString(36).slice(2, 8);
+  $("olText").value = "";
+  try {
+    const meta = c.type === "dm" ? {type: "dm", members: [me, c.peer], names: {[me]: myName(), [c.peer]: c.name}} : {};
+    await DB.set("chats/" + c.id, {...meta, last: t.slice(0, 80), lastBy: me, lastTs: ts}, true);
+    await DB.set("chats/" + c.id + "/msgs/" + id, {from: me, n: myName(), text: t, ts});
+    (OL.msgs[c.id] || (OL.msgs[c.id] = [])).push({id, from: me, n: myName(), text: t, ts});
+    N.seen[c.id] = ts; saveN(); say2(""); OL.sig.msgs = ""; paintOnline(); scrollEnd(true); olTick(true);
+  } catch (err) { $("olText").value = t; say2("No se pudo enviar el mensaje." + errTxt(err)); }
+}
+async function createGroup() {
+  const name = tidy($("olGName").value, 30), me = myId(), picks = [...$("olGPick").querySelectorAll("input:checked")].map(i => i.value);
+  const msg = $("olGMsg");
+  if (name.length < 2) { msg.textContent = "Ponle un nombre al grupo (mínimo 2 letras)."; return; }
+  if (!picks.length) { msg.textContent = "Elige al menos un amigo."; return; }
+  if (picks.length > 19) { msg.textContent = "Un grupo puede tener hasta 20 personas."; return; }
+  const fl = friendsList(), names = {[me]: myName()}; for (const id of picks) names[id] = (fl.find(f => f.id === id) || {name: "?"}).name;
+  const gid = "g" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  try {
+    await DB.set("chats/" + gid, {type: "group", name, owner: me, members: [me, ...picks], names, last: "Grupo creado", lastBy: me, lastTs: Date.now(), ts: Date.now()});
+    $("olGroupForm").hidden = true; $("olGName").value = ""; msg.textContent = "";
+    await olTick(true); openChat(gid);
+  } catch (e) { msg.textContent = "No se pudo crear el grupo." + errTxt(e); }
+}
+function openGroupForm() {
+  const box = $("olGPick"), fl = friendsList(); box.textContent = "";
+  if (!fl.length) box.append(el("p", "mu", "Primero necesitas amigos: búscalos arriba y envíales una solicitud."));
+  for (const f of fl) { const l = el("label", "olpick"), i = document.createElement("input"); i.type = "checkbox"; i.value = f.id; l.append(i, el("span", "", f.name)); box.append(l); }
+  $("olGroupForm").hidden = false; $("olGName").focus();
+}
+async function leaveGroup(c) {
+  if (!confirm("¿Salir del grupo «" + c.name + "»?")) return;
+  try { await DB.set("chats/" + c.id, {members: c.members.filter(x => x !== myId())}, true); } catch (e) { say2("No se pudo salir." + errTxt(e)); return; }
+  closeChat(); await olTick(true);
+}
+async function addToGroup(c, ids) {
+  if (!ids.length) return;
+  const fl = friendsList(), names = {...c.names}; for (const id of ids) names[id] = (fl.find(f => f.id === id) || {name: "?"}).name;
+  if (c.members.length + ids.length > 20) return say2("Un grupo puede tener hasta 20 personas.");
+  try { await DB.set("chats/" + c.id, {members: [...c.members, ...ids], names}, true); } catch (e) { say2("No se pudo añadir." + errTxt(e)); return; }
+  OL.sig = {}; await olTick(true);
+}
+
+/* ---------- pintar ---------- */
+const hhmm = ts => new Date(ts).toLocaleTimeString("es-ES", {hour: "2-digit", minute: "2-digit"});
+const dayLbl = ts => { const d = new Date(ts), t = new Date(); return d.toDateString() === t.toDateString() ? "Hoy" : d.toLocaleDateString("es-ES", {day: "numeric", month: "long"}); };
+function scrollEnd(force) { const b = $("olMsgs"); if (force || b.scrollHeight - b.scrollTop - b.clientHeight < 120) b.scrollTop = b.scrollHeight; }
+function counts() {
+  if (!N) return {chats: 0, avisos: 0};
+  const chats = convs().filter(unread).length, avisos = reqIn().length + N.items.filter(i => !i.read).length;
+  return {chats, avisos};
+}
+function paintBadges() {
+  const c = counts(), tot = c.chats + c.avisos;
+  for (const [id, n] of [["olBadge", tot], ["olTabBadgeC", c.chats], ["olTabBadgeA", c.avisos]]) { const b = $(id); if (!b) continue; b.hidden = !n; b.textContent = n > 9 ? "9+" : n; }
+}
+function listItem(c) {
+  const b = el("button", "olitem" + (OL.cid === c.id ? " sel" : "") + (unread(c) ? " unread" : "")), g = el("span", "olav"), mid = el("span", "olmid");
+  b.type = "button";
+  if (c.type === "dm") {
+    const p = (pcache[c.peer] || {}).d, rk = p ? Math.min(RANKS.length - 1, Math.max(0, Math.floor(+p.rank) || 0)) : 0;
+    g.innerHTML = gemSVG(rk, 34); if (isOn(p)) g.classList.add("on");
+  } else if (c.type === "rank") g.textContent = "🏆"; else g.textContent = "👥";
+  const top = el("span", "oltop"); top.append(el("b", "", c.name));
+  if (c.lastTs) top.append(el("span", "mu", hhmm(c.lastTs)));
+  const sub = c.type === "rank" ? "Quién gana más esta semana" : c.last ? (c.lastBy === myId() ? "Tú: " : (c.type === "group" ? tidy(String((c.names || {})[c.lastBy] || ""), 20) + ": " : "")) + c.last : c.type === "dm" ? ((pcache[c.peer] || {}).d ? (isOn((pcache[c.peer] || {}).d) ? "En línea" : "Desconectado") : "Escribe el primer mensaje") : "Sin mensajes";
+  mid.append(top, el("span", "olsub", sub)); b.append(g, mid);
+  if (unread(c)) b.append(el("span", "nbadge", "●"));
+  if (c.type === "dm") {
+    const s = el("span", "olstar" + (c.fav ? " on" : ""), c.fav ? "★" : "☆"); s.setAttribute("role", "button"); s.title = c.fav ? "Quitar de favoritos" : "Añadir a favoritos"; s.setAttribute("aria-label", s.title);
+    s.addEventListener("click", e => { e.stopPropagation(); N.fav[c.peer] = !c.fav; saveN(); OL.sig.list = ""; paintOnline(); });
+    b.append(s);
+  }
+  b.addEventListener("click", () => openChat(c.id));
+  return b;
+}
+function paintList() {
+  const list = convs(), items = [RANKCONV, ...list];
+  const sig = JSON.stringify([OL.cid, items.map(c => [c.id, c.name, c.last, c.lastTs, c.fav, unread(c), c.type === "dm" ? isOn((pcache[c.peer] || {}).d) : 0, c.type === "dm" ? ((pcache[c.peer] || {}).d || {}).rank : 0])]);
+  if (sig === OL.sig.list) return; OL.sig.list = sig;
+  const box = $("olList"); box.textContent = "";
+  for (const c of items) box.append(listItem(c));
+  if (!list.length) box.append(el("p", "mu olhint", "Aún no tienes amigos ni grupos. Busca a un jugador por su nombre arriba y envíale una solicitud de amistad."));
+}
+async function paintPanel(c) {
+  const box = $("olPanel");
+  if (!OL.panel) { box.hidden = true; OL.sig.panel = ""; return; }
+  box.hidden = false;
+  const me = myId();
+  if (OL.panel === "rank") {
+    const ids = c.type === "rank" ? [me, ...friendsList().map(f => f.id)] : c.members;
+    const rows = await Promise.all(ids.map(async id => {
+      if (id === me) return {id, name: myName(), rank: S.rank, wp: Math.round(weekly())};
+      const p = await prof(id); return {id, name: p ? tidy(String(p.name), 20) : tidy(String((c.names || {})[id] || "?"), 20), rank: p ? Math.floor(+p.rank) || 0 : 0, wp: wkOf(p)};
+    }));
+    if (!OL.panel || OL.cid !== c.id) return;
+    rows.sort((a, b) => b.wp - a.wp || a.name.localeCompare(b.name, "es"));
+    const t0 = Date.parse(wkKey()), end = t0 + 7 * 864e5, left = end - Date.now(), d = Math.floor(left / 864e5), h = Math.floor(left % 864e5 / 36e5);
+    box.textContent = "";
+    box.append(el("h3", "", "🏆 Ranking de esta semana"), el("p", "mu", "Gana quien más beneficios consigue en el simulador desde el lunes. Termina en " + d + " d " + h + " h y vuelve a empezar de cero."));
+    const ol = el("ol", "olrank");
+    rows.forEach((r, i) => {
+      const li = el("li", r.id === me ? "me" : ""), g = el("span"), n = el("b", "", (["🥇", "🥈", "🥉"][i] || (i + 1) + "º") + " " + r.name + (r.id === me ? " (tú)" : "")), v = el("span", cls(r.wp), (r.wp > 0 ? "+" : "") + usd(r.wp));
+      g.innerHTML = gemSVG(Math.min(RANKS.length - 1, Math.max(0, r.rank)), 24); li.append(g, n, v); ol.append(li);
+    });
+    box.append(ol);
+    if (c.type === "rank" && rows.length < 2) box.append(el("p", "mu", "Cuando tengas amigos aparecerán aquí."));
+  } else if (OL.panel === "info") {
+    box.textContent = "";
+    if (c.type === "group") {
+      box.append(el("h3", "", "Miembros (" + c.members.length + ")"));
+      const ul = el("ul", "olmembers");
+      for (const id of c.members) { const p = id === me ? null : (pcache[id] || {}).d, li = el("li"); li.append(el("span", "dot" + (id === me || isOn(p) ? " on" : "")), el("span", "", (id === me ? myName() + " (tú)" : tidy(String((c.names || {})[id] || "?"), 20)) + (id === c.owner ? " · creador" : ""))); ul.append(li); }
+      box.append(ul);
+      const fl = friendsList().filter(f => !c.members.includes(f.id));
+      if (fl.length) {
+        box.append(el("h3", "", "Añadir amigos")); const w = el("div", "olpicks");
+        for (const f of fl) { const l = el("label", "olpick"), i = document.createElement("input"); i.type = "checkbox"; i.value = f.id; l.append(i, el("span", "", f.name)); w.append(l); }
+        const ab = el("button", "p", "Añadir al grupo"); ab.type = "button"; ab.addEventListener("click", () => addToGroup(c, [...w.querySelectorAll("input:checked")].map(i => i.value)));
+        box.append(w, ab);
+      }
+      const lv = el("button", "sellbtn", "Salir del grupo"); lv.type = "button"; lv.addEventListener("click", () => leaveGroup(c)); box.append(el("p"), lv);
+    } else {
+      const p = await prof(c.peer); if (!OL.panel || OL.cid !== c.id) return;
+      box.textContent = ""; box.append(el("h3", "", c.name));
+      if (p) {
+        const rk = Math.min(RANKS.length - 1, Math.max(0, Math.floor(+p.rank) || 0));
+        box.append(el("p", "olrk", RANKS[rk][0] + " · " + usd(+p.profit || 0)));
+        if (p.from) box.append(el("p", "mu", "📍 " + tidy(String(p.from), 40)));
+        box.append(el("p", "", tidy(String(p.bio || ""), 160) || "Sin descripción."));
+        box.append(el("p", "mu", isOn(p) ? "● En línea" : "Desconectado" + (p.seen > 0 ? " · " + ago(Date.now() - p.seen) : "")));
+      }
+      const rm = el("button", "sellbtn", "Quitar de mis amigos"); rm.type = "button"; rm.addEventListener("click", () => removeFriend({id: c.peer, name: c.name, pid: c.id})); box.append(rm);
+    }
+  }
+}
+function paintMsgs() {
+  const c = conv(OL.cid); if (!c || c.type === "rank") return;
+  const list = OL.msgs[c.id] || [], me = myId(), sig = c.id + "|" + list.length + "|" + (list.length ? list[list.length - 1].id : "");
+  if (sig === OL.sig.msgs) return; OL.sig.msgs = sig;
+  const box = $("olMsgs"), near = box.scrollHeight - box.scrollTop - box.clientHeight < 120; box.textContent = "";
+  if (!list.length) box.append(el("p", "mu olhint", c.type === "dm" ? "Todavía no hay mensajes. Saluda a " + c.name + "." : "Todavía no hay mensajes en el grupo."));
+  let day = "";
+  for (const m of list) {
+    const dl = dayLbl(m.ts); if (dl !== day) { day = dl; box.append(el("div", "olday", dl)); }
+    const b = el("div", "msg" + (m.from === me ? " me" : ""));
+    if (c.type === "group" && m.from !== me) b.append(el("span", "msgn", m.n || tidy(String((c.names || {})[m.from] || "?"), 20)));
+    b.append(el("span", "msgt", m.text), el("span", "msgh", hhmm(m.ts))); box.append(b);
+  }
+  if (near) box.scrollTop = box.scrollHeight;
+}
+function paintHead(c) {
+  $("olTitle").textContent = c.name;
+  let sub = "";
+  if (c.type === "dm") { const p = (pcache[c.peer] || {}).d; sub = !p ? "" : isOn(p) ? "● En línea" : "Desconectado" + (p.seen > 0 ? " · " + ago(Date.now() - p.seen) : ""); $("olSub").className = "mu" + (isOn(p) ? " live" : ""); }
+  else if (c.type === "group") { const on = c.members.filter(id => id === myId() || isOn((pcache[id] || {}).d)).length; sub = c.members.length + " miembros · " + on + " en línea"; $("olSub").className = "mu"; }
+  else { sub = "Tú y tus amigos"; $("olSub").className = "mu"; }
+  $("olSub").textContent = sub;
+  $("olRankBtn").hidden = c.type === "dm"; $("olInfoBtn").hidden = c.type === "rank";
+  $("olRankBtn").setAttribute("aria-pressed", OL.panel === "rank"); $("olInfoBtn").setAttribute("aria-pressed", OL.panel === "info");
+  $("olInfoBtn").textContent = c.type === "group" ? "👥 Grupo" : "ℹ Perfil";
+  $("olForm").hidden = c.type === "rank";
+}
+function paintAvisos() {
+  const box = $("olAvisos"), me = myId();
+  const sig = JSON.stringify([OL.fr.map(x => [x.id, x.status]), N.items.map(i => [i.id, i.read])]);
+  if (sig === OL.sig.av) return; OL.sig.av = sig; box.textContent = "";
+  const rin = reqIn(), rout = reqOut();
+  box.append(el("h2", "", "Solicitudes de amistad"));
+  if (!rin.length) box.append(el("p", "mu", "No tienes solicitudes pendientes."));
+  for (const x of rin) {
+    const id = other(x), p = (pcache[id] || {}).d, row = el("div", "olres"), g = el("span"), mid = el("div");
+    const rk = p ? Math.min(RANKS.length - 1, Math.max(0, Math.floor(+p.rank) || 0)) : 0; g.innerHTML = gemSVG(rk, 34);
+    mid.append(el("b", "", nameIn(x, id)), el("span", "mu", "quiere ser tu amigo" + (p ? " · " + RANKS[rk][0] : "")));
+    const ok = el("button", "p", "Aceptar"), no = el("button", "sellbtn", "Rechazar"); ok.type = no.type = "button";
+    ok.addEventListener("click", () => respond(x, true)); no.addEventListener("click", () => respond(x, false));
+    row.append(g, mid, ok, no); box.append(row);
+    if (!p) prof(id);
+  }
+  if (rout.length) {
+    box.append(el("h3", "", "Enviadas, esperando respuesta"));
+    for (const x of rout) { const row = el("div", "olres"), mid = el("div"), c = el("button", "", "Cancelar"); c.type = "button"; mid.append(el("b", "", nameIn(x, other(x)))); c.addEventListener("click", () => respond(x, false)); row.append(el("span"), mid, c); box.append(row); }
+  }
+  box.append(el("h2", "", "Novedades"));
+  if (!N.items.length) box.append(el("p", "mu", "Aquí verás quién te adelanta en los rankings de tus grupos y cuándo aceptan tus solicitudes."));
+  for (const i of N.items) { const r = el("div", "olnews" + (i.read ? "" : " new")); r.append(el("span", "", i.k === "rank" ? "🏆" : "✅"), el("span", "", i.txt), el("span", "mu", ago(Date.now() - i.ts))); box.append(r); }
+  if (N.items.length) { const b = el("button", "", "Borrar novedades"); b.type = "button"; b.addEventListener("click", () => { N.items = []; saveN(); OL.sig.av = ""; paintOnline(); paintBadges(); }); box.append(b); }
+}
+function paintOnline() {
+  if ($("online").hidden || !N) return;
+  const has = !!myName();
+  $("olGate").hidden = has; $("olBody").hidden = !has;
+  for (const [id, on] of [["olTabC", OL.tab === "chats"], ["olTabA", OL.tab === "avisos"]]) $(id).setAttribute("aria-pressed", on);
+  if (!has) return;
+  $("olChats").hidden = OL.tab !== "chats"; $("olAvisos").hidden = OL.tab !== "avisos";
+  if (OL.tab === "avisos") {
+    paintAvisos();
+    if (N.items.some(i => !i.read)) { setTimeout(() => { if (OL.tab === "avisos" && N) { N.items.forEach(i => i.read = true); saveN(); OL.sig.av = ""; paintBadges(); } }, 1500); }
+    return;
+  }
+  paintList();
+  const c = OL.cid && conv(OL.cid);
+  $("olEmpty").hidden = !!c; $("olChat").hidden = !c;
+  if (!c) { if (OL.cid) closeChat(); return; }
+  paintHead(c); paintMsgs(); paintPanel(c);
+}
+function setTab(t) { OL.tab = t; OL.sig = {}; paintOnline(); }
+function openOnline() { ensure(); if (!N) loadN(); OL.sig = {}; paintOnline(); olTick(true); }
+$("olTabC").addEventListener("click", () => setTab("chats"));
+$("olTabA").addEventListener("click", () => setTab("avisos"));
+$("olGoPerfil").addEventListener("click", () => go("perfil"));
+$("olSearch").addEventListener("input", () => { clearTimeout(OL.st); OL.st = setTimeout(doSearch, 250); });
+$("olNew").addEventListener("click", openGroupForm);
+$("olGCancel").addEventListener("click", () => { $("olGroupForm").hidden = true; });
+$("olGCreate").addEventListener("click", createGroup);
+$("olBack").addEventListener("click", closeChat);
+$("olForm").addEventListener("submit", sendMsg);
+$("olRankBtn").addEventListener("click", () => { OL.panel = OL.panel === "rank" ? "" : "rank"; OL.sig.panel = ""; paintOnline(); });
+$("olInfoBtn").addEventListener("click", () => { OL.panel = OL.panel === "info" ? "" : "info"; paintOnline(); });
 
 const acct = () => S[S.mode];
 const livePx = s => { const p = prices[s]; return fresh.has(s) && p && p.v > 0 && p.cur === "USD" ? p.v : null; };
@@ -2341,18 +2794,20 @@ const baseGo = go;
 go = function (v) {
   ensure();
   baseGo(v);
-  const on = v === "sim", pf = v === "perfil", real = v === "market" || v === "wallet";
-  $("sim").hidden = !on; $("perfil").hidden = !pf; $("realSub").hidden = !real;
-  document.querySelector(".hero").hidden = on || pf;
-  $("navR").setAttribute("aria-pressed", real); $("navS").setAttribute("aria-pressed", on); $("navP").setAttribute("aria-pressed", pf);
+  const on = v === "sim", pf = v === "perfil", ol = v === "online", real = v === "market" || v === "wallet";
+  $("sim").hidden = !on; $("perfil").hidden = !pf; $("online").hidden = !ol; $("realSub").hidden = !real;
+  document.querySelector(".hero").hidden = on || pf || ol;
+  $("navR").setAttribute("aria-pressed", real); $("navS").setAttribute("aria-pressed", on); $("navO").setAttribute("aria-pressed", ol); $("navP").setAttribute("aria-pressed", pf);
   perfilOn = pf;
   if (on) enter(); else leave();
   if (pf) openPerfil();
+  if (ol) openOnline();
 };
 const baseClose = closeSession;
-closeSession = function () { leave(); stopSocial(); S = null; Object.keys(hists).forEach(k => delete hists[k]); $("sim").hidden = true; $("perfil").hidden = true; baseClose(); };
+closeSession = function () { leave(); stopSocial(); S = null; Object.keys(hists).forEach(k => delete hists[k]); $("sim").hidden = true; $("perfil").hidden = true; $("online").hidden = true; baseClose(); };
 $("navR").addEventListener("click", () => $("navM").click());
 $("navS").addEventListener("click", () => go("sim"));
+$("navO").addEventListener("click", () => go("online"));
 $("navP").addEventListener("click", () => go("perfil"));
 })();
 openAccess();
